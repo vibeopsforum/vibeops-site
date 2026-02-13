@@ -1,0 +1,74 @@
+[
+  {
+    "id": "proj-4",
+    "repoUrl": "https://github.com/block/goose",
+    "owner": "block",
+    "repo": "goose",
+    "title": "Goose",
+    "description": "An open-source, extensible AI agent that goes beyond code suggestions. Goose installs, executes, debugs, and deploys with MCP tool support.",
+    "author": "Block",
+    "tags": [
+      "vibecoding",
+      "mcp",
+      "agent"
+    ],
+    "submittedAt": "2026-02-05T16:00:00Z",
+    "stars": 4700,
+    "language": "Rust",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/16574060"
+  },
+  {
+    "id": "proj-3",
+    "repoUrl": "https://github.com/langchain-ai/langgraph",
+    "owner": "langchain-ai",
+    "repo": "langgraph",
+    "title": "LangGraph",
+    "description": "Build resilient language agents as graphs. Supports cycles, controllability, and persistence for complex agentic workflows.",
+    "author": "LangChain",
+    "tags": [
+      "agents",
+      "ao",
+      "framework"
+    ],
+    "submittedAt": "2026-02-01T09:00:00Z",
+    "stars": 10300,
+    "language": "Python",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/126733545"
+  },
+  {
+    "id": "proj-2",
+    "repoUrl": "https://github.com/google/A2A",
+    "owner": "google",
+    "repo": "A2A",
+    "title": "Agent-to-Agent Protocol",
+    "description": "An open protocol enabling communication and interoperability between opaque agentic applications.",
+    "author": "Google",
+    "tags": [
+      "a2a",
+      "protocol",
+      "agents"
+    ],
+    "submittedAt": "2026-01-20T14:00:00Z",
+    "stars": 8400,
+    "language": "Python",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/1342004"
+  },
+  {
+    "id": "proj-1",
+    "repoUrl": "https://github.com/modelcontextprotocol/servers",
+    "owner": "modelcontextprotocol",
+    "repo": "servers",
+    "title": "MCP Reference Servers",
+    "description": "Official reference implementations of Model Context Protocol servers for filesystem, GitHub, Slack, databases, and more.",
+    "author": "Anthropic",
+    "tags": [
+      "mcp",
+      "reference",
+      "tooling"
+    ],
+    "submittedAt": "2026-01-15T10:00:00Z",
+    "stars": 15200,
+    "language": "TypeScript",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/182288808"
+  }
+]

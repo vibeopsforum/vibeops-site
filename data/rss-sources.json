@@ -1,0 +1,32 @@
+[
+  {
+    "id": "openai-blog",
+    "name": "OpenAI Blog",
+    "url": "https://openai.com/blog/rss.xml",
+    "type": "news"
+  },
+  {
+    "id": "anthropic-news",
+    "name": "Anthropic News",
+    "url": "https://www.anthropic.com/rss.xml",
+    "type": "news"
+  },
+  {
+    "id": "google-ai-blog",
+    "name": "Google AI Blog",
+    "url": "https://blog.google/technology/ai/rss/",
+    "type": "news"
+  },
+  {
+    "id": "hacker-news-ai",
+    "name": "Hacker News – AI",
+    "url": "https://hnrss.org/newest?q=AI+agents",
+    "type": "content"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison's Weblog",
+    "url": "https://simonwillison.net/atom/everything/",
+    "type": "content"
+  }
+]

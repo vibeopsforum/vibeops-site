@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "title": "VibeOps Weekly Standup",
+    "date": "2026-02-20T17:00:00Z",
+    "endDate": "2026-02-20T18:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "location": "Slack Huddle",
+    "url": "",
+    "description": "Weekly community standup — share what you're building with vibecoding, AO agents, A2A, and MCP.",
+    "tags": ["recurring", "community"]
+  },
+  {
+    "id": "2",
+    "title": "A2A Protocol Deep-Dive",
+    "date": "2026-03-05T18:00:00Z",
+    "endDate": "2026-03-05T19:30:00Z",
+    "timezone": "America/New_York",
+    "location": "Zoom",
+    "url": "https://zoom.us/j/example",
+    "description": "Hands-on walkthrough of the Agent-to-Agent (A2A) protocol: architecture, message format, and real-world integration patterns.",
+    "tags": ["a2a", "workshop"]
+  },
+  {
+    "id": "3",
+    "title": "MCP Tool-Server Hackathon",
+    "date": "2026-03-15T14:00:00Z",
+    "endDate": "2026-03-15T20:00:00Z",
+    "timezone": "America/Chicago",
+    "location": "Virtual",
+    "url": "",
+    "description": "Build and demo an MCP tool server in one afternoon. Prizes for the most creative integration.",
+    "tags": ["mcp", "hackathon"]
+  },
+  {
+    "id": "4",
+    "title": "Vibecoding Show & Tell",
+    "date": "2026-03-22T16:00:00Z",
+    "endDate": "2026-03-22T17:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "location": "Slack Huddle",
+    "url": "",
+    "description": "Demo your latest vibecoding projects — apps, prototypes, or experiments built with AI-assisted workflows.",
+    "tags": ["vibecoding", "demo"]
+  },
+  {
+    "id": "5",
+    "title": "AO Integration Office Hours",
+    "date": "2026-04-02T15:00:00Z",
+    "endDate": "2026-04-02T16:00:00Z",
+    "timezone": "America/New_York",
+    "location": "Google Meet",
+    "url": "",
+    "description": "Open office hours: bring your AO integration questions and get live help from the community.",
+    "tags": ["ao", "office-hours"]
+  }
+]
