@@ -26,9 +26,9 @@ Open [http://localhost:3000](http://localhost:3000) to see the site.
 
 ### 1. Find something to work on
 
-- Check the [open issues](https://github.com/vibeops-community/vibeops-site/issues) for bugs and feature requests.
+- Check the [open issues](https://github.com/vibeopsforum/vibeops-site/issues) for bugs and feature requests.
 - Look for issues labeled `good first issue` or `help wanted`.
-- Have an idea? Open a [discussion](https://github.com/vibeops-community/vibeops-site/discussions) first to get feedback before starting a large change.
+- Have an idea? Open a [discussion](https://github.com/vibeopsforum/vibeops-site/discussions) first to get feedback before starting a large change.
 
 ### 2. Create a branch
 
@@ -130,7 +130,7 @@ This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.
 
 ## Questions?
 
-- Open a [GitHub Discussion](https://github.com/vibeops-community/vibeops-site/discussions)
+- Open a [GitHub Discussion](https://github.com/vibeopsforum/vibeops-site/discussions)
 - Ask in the [VibeOps Slack](https://vibeops.community)
 
 Thank you for helping build the VibeOps community!

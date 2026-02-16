@@ -39,7 +39,7 @@ This is the companion website for the [VibeOps Slack community](https://vibeops.
 
 ```bash
 # Clone the repo
-git clone https://github.com/vibeops-community/vibeops-site.git
+git clone https://github.com/vibeopsforum/vibeops-site.git
 cd vibeops-site
 
 # Install dependencies
@@ -119,15 +119,15 @@ We welcome contributions of all kinds! See [CONTRIBUTING.md](CONTRIBUTING.md) fo
 - **Add an event**: Edit `data/events.json` and add your community event.
 - **Add an RSS source**: Edit `data/rss-sources.json` to include a new content provider or news source.
 - **Improve a topic explainer**: Edit `app/about/page.tsx` to refine the Vibecoding, AO, A2A, or MCP descriptions.
-- **Fix a bug or improve the UI**: Check the [open issues](https://github.com/vibeops-community/vibeops-site/issues).
+- **Fix a bug or improve the UI**: Check the [open issues](https://github.com/vibeopsforum/vibeops-site/issues).
 
 ---
 
 ## Community
 
 - **Slack**: [Join the VibeOps Slack](https://vibeops.community)
-- **Issues**: [GitHub Issues](https://github.com/vibeops-community/vibeops-site/issues) for bugs and feature requests
-- **Discussions**: [GitHub Discussions](https://github.com/vibeops-community/vibeops-site/discussions) for ideas and questions
+- **Issues**: [GitHub Issues](https://github.com/vibeopsforum/vibeops-site/issues) for bugs and feature requests
+- **Discussions**: [GitHub Discussions](https://github.com/vibeopsforum/vibeops-site/discussions) for ideas and questions
 
 ---
 
