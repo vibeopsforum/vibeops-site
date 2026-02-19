@@ -1,7 +1,8 @@
 import Link from "next/link";
+import { SLACK_INVITE_URL } from "@/lib/constants";
 
 export default function Footer() {
-  const slackUrl = process.env.NEXT_PUBLIC_SLACK_INVITE ?? "#";
+  const slackUrl = SLACK_INVITE_URL;
 
   return (
     <footer className="border-t border-white/10 bg-gray-950 text-gray-400">

@@ -54,13 +54,9 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### Environment Variables
+### Configuration
 
-See [`.env.example`](.env.example) for all available variables. The only required one is:
-
-| Variable                  | Description                          | Required |
-| ------------------------- | ------------------------------------ | -------- |
-| `NEXT_PUBLIC_SLACK_INVITE` | Public Slack invite URL for CTAs     | Yes      |
+The Slack invite URL is hardcoded in [`lib/constants.ts`](lib/constants.ts). No environment variables are required to run the site.
 
 ---
 
@@ -125,7 +121,7 @@ We welcome contributions of all kinds! See [CONTRIBUTING.md](CONTRIBUTING.md) fo
 
 ## Community
 
-- **Slack**: [Join the VibeOps Slack](https://vibeops.community)
+- **Slack**: [Join the VibeOps Slack (500+ members!)](https://join.slack.com/t/vibeopsforum/shared_invite/zt-3pgetqklv-_F1SDrDVKEFinIRg9PlQ3Q)
 - **Issues**: [GitHub Issues](https://github.com/vibeopsforum/vibeops-site/issues) for bugs and feature requests
 - **Discussions**: [GitHub Discussions](https://github.com/vibeopsforum/vibeops-site/discussions) for ideas and questions
 

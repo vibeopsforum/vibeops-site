@@ -1,11 +1,16 @@
+import { SLACK_INVITE_URL } from "@/lib/constants";
+
 export default function SlackCTA() {
-  const slackUrl = process.env.NEXT_PUBLIC_SLACK_INVITE ?? "#";
+  const slackUrl = SLACK_INVITE_URL;
 
   return (
     <section className="rounded-2xl border border-indigo-500/20 bg-indigo-950/40 px-6 py-10 text-center sm:px-12">
       <h2 className="text-2xl font-bold text-white sm:text-3xl">
         Join the VibeOps Slack
       </h2>
+      <p className="mx-auto mt-2 text-sm font-medium text-indigo-300">
+        Over 500 members have joined!
+      </p>
       <p className="mx-auto mt-3 max-w-lg text-gray-300">
         Connect with builders, share projects, get help, and stay in the loop on
         vibecoding, AO integration, A2A, and MCP.
