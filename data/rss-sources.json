@@ -28,5 +28,11 @@
     "name": "Simon Willison's Weblog",
     "url": "https://simonwillison.net/atom/everything/",
     "type": "content"
+  },
+  {
+    "id": "modern-network-engineering",
+    "name": "Modern Network Engineering",
+    "url": "https://ooowrites.substack.com/feed",
+    "type": "content"
   }
 ]
